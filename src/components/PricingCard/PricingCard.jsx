@@ -31,7 +31,9 @@ function PricingCard({ title, priceAmount, pricePeriod, includesText, features, 
                 </div>
             </div>
 
-            <Button label={buttonText} variant={buttonVariant} />
+            <div className="mt-auto w-full min-w-0">
+                <Button label={buttonText} variant={buttonVariant} />
+            </div>
         </div>
     );
 }
